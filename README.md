@@ -6,6 +6,8 @@ AI Engineering:
 
 Machine Learning: https://github.com/andrewekhalel/MLQuestions#computer-vision
 
+PostgreSQL: https://github.com/DevWizardHQ/software-engineering-interview-preparation/blob/main/databases/postgresql-interview-questions.md
+
 Deep Learning: 
 
 Computer Vision:
